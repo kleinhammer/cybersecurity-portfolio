@@ -1,6 +1,6 @@
 # David Klein — Cybersecurity Portfolio
 
-Security architect focused on Microsoft identity, enterprise PKI, and cloud security. CISSP Associate; GIAC GCFA, GCIA, GCIH, GSEC, GPYC, GISF, and GFACT. Finishing my B.S. in Applied Cybersecurity at the SANS Technology Institute (expected 12/2026).
+Security architect focused on Microsoft identity, enterprise PKI, and cloud security. CISSP; GIAC GCFA, GCIA, GCIH, GSEC, GPYC, GISF, and GFACT. Finishing my B.S. in Applied Cybersecurity at the SANS Technology Institute (expected 12/2026).
 
 [LinkedIn](https://www.linkedin.com/in/kleincyber/) · [Credly](https://www.credly.com/users/david-klein.c72f15a4) · [GitHub](https://github.com/kleinhammer)
 
