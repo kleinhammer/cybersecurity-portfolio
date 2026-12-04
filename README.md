@@ -30,8 +30,8 @@ I competed in all three Fall 2026 games, playing in the **Experienced Student Br
 
 ### Score Reports
 
-- **Individual Game Scouting Report:** [cyberskyline.com/report/JHT4C9C5D5R1](https://cyberskyline.com/report/JHT4C9C5D5R1)
-- **Team Game Scouting Report:** [cyberskyline.com/report/6J05X70589WC](https://cyberskyline.com/report/6J05X70589WC)
+- **Individual Game Scouting Report:** [PDF](reports/NCL-Fall-2026-Individual-Game-Scouting-Report.pdf) (Cyber Skyline validation ID `JHT4C9C5D5R1`)
+- **Team Game Scouting Report:** [PDF](reports/NCL-Fall-2026-Team-Game-Scouting-Report.pdf) (Cyber Skyline validation ID `6J05X70589WC`)
 
 **Top categories**
 
